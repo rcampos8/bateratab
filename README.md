@@ -1,8 +1,18 @@
 # BateraTab
-PWA estática de tablaturas de bateria e acompanhamento YouTube.
+
+Aplicação web/PWA para organizar e praticar tablaturas de bateria que o utilizador criou, possui ou tem autorização para usar.
+
+## Pesquisa e conteúdos
+
+- A pesquisa principal procura apenas na biblioteca local deste utilizador.
+- Não existe integração, recolha automatizada, scraping ou importação de conteúdos do Songsterr.
+- Não copiar nem redistribuir tablaturas, partituras, áudio ou outros conteúdos protegidos de serviços externos.
+- Para conteúdos de terceiros, utilizar apenas materiais próprios, de domínio público ou disponibilizados sob uma licença que permita expressamente o uso pretendido. Confirmar também as condições da fonte e atribuir créditos quando a licença o exigir.
 
 ## Publicar
-No GitHub: Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save.
-O endereço será https://rcampos8.github.io/bateratab/ .
 
-A aplicação guarda a biblioteca localmente no navegador. A pesquisa de tablaturas abre fontes externas; não existe ainda um catálogo integrado nem importação Guitar Pro nesta versão.
+GitHub Pages: Settings → Pages → Build and deployment → Source: GitHub Actions.
+
+O endereço previsto é https://rcampos8.github.io/bateratab/ .
+
+A biblioteca é guardada localmente no navegador.
